@@ -15,8 +15,8 @@ const nextConfig = {
 
   // GitHub Pages 会把站点部署在 https://<username>.github.io/<REPO_NAME>/
   // 因此需要设置子路径前缀，否则所有静态资源 404
-  basePath: isProd ? `/${REPO_NAME}` : '',
-  assetPrefix: isProd ? `/${REPO_NAME}/` : '',
+  //basePath: isProd ? `/${REPO_NAME}` : '',
+  //assetPrefix: isProd ? `/${REPO_NAME}/` : '',
 
   // 让导出的每个路由生成 index.html，避免 GitHub Pages 的路径 404
   trailingSlash: true,
