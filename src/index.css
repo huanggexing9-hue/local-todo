@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #fbfbfa;
+  --color-ink: #37352f;
+  --color-ink-soft: #787066;
+  --color-line: #eeedea;
+  --color-accent: #2f6f4f;
+  --color-accent-soft: #e9f2ec;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 15% -10%, #f2f0ec 0%, transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, #eef2ef 0%, transparent 55%),
+    var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+}
+
+/* Custom checkbox tick animation */
+@keyframes tick {
+  from { stroke-dashoffset: 20; }
+  to { stroke-dashoffset: 0; }
+}
+.tick-path {
+  stroke-dasharray: 20;
+  animation: tick 0.28s ease forwards;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: #e3e1dc; border-radius: 8px; border: 3px solid transparent; background-clip: content-box; }
